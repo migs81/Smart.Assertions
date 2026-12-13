@@ -6,6 +6,17 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <RootNamespace>Smart.Assertions</RootNamespace>
+
+        <PackageId>Smart.Assertions</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>Migs81</Authors>
+        <Description>A lightweight .NET library providing simple, expressive, and reusable assertion methods.</Description>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageProjectUrl>https://github.com/migs81/Smart.Assertions</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/migs81/Smart.Assertions</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <PackageTags>csharp;assertions;library</PackageTags>
+        <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     </PropertyGroup>
 
 </Project>
